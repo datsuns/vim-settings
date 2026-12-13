@@ -148,8 +148,8 @@ let g:ctrlp_match_func = {'match': 'ctrlp_matchfuzzy#matcher'}
 let g:ctrlp_working_path_mode = 'ra'
 let g:ctrlp_map = '<Space>f'
 let g:ctrlp_custom_ignore = {
-  \ 'dir':  '\v[\/]\.(git|hg|svn)$',
-  \ 'file': '\v\.(exe|so|dll|class)$',
+  \ 'dir':  '\v[\/](\.(git|hg|svn)|node_modules)$',
+  \ 'file': '\v\.(exe|so|dll|class|o|a)$',
   \ }
 "}}}
 
@@ -258,4 +258,12 @@ augroup MyAutoCmd
         autocmd BufRead *.pdf :enew | 0read !pdftotext -layout -nopgbrk "#" -
     endif
 augroup END
+"""
+
+"""vim-agy
+" let g:agy_debug = 1
+" let g:agy_debug_log_file = '~/Desktop/vim_agy_debug.log'
+" let g:agy_mode = 'auto'
+" let g:agy_allowlist = ['*']
+" let g:lsp_async_completion = 1
 """
