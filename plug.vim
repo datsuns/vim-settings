@@ -18,6 +18,7 @@ Plug 'mattn/ctrlp-matchfuzzy'
 Plug 'cespare/vim-toml',          { 'for': 'toml' }
 Plug 'peterhoeg/vim-qml',         { 'for': 'qml' }
 Plug 'vim-jp/cpp-vim',            { 'for': 'cpp' }
+Plug 'bfrg/vim-c-cpp-modern',     { 'for': 'cpp' }
 Plug 'PProvost/vim-ps1',          { 'for': 'ps1' }
 Plug 'dart-lang/dart-vim-plugin', { 'for': 'dart' }
 Plug 'thosakwe/vim-flutter',      { 'for': 'dart' } 
